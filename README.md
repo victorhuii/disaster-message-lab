@@ -1,5 +1,9 @@
 # Disaster Message Lab
 
+<!-- project-navigation:start -->
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md)
+<!-- project-navigation:end -->
+
 A duplicate-aware multilabel text-classification lab with reproducible ETL, validation-only threshold selection and explicit unsupported-label coverage.
 
 ## Run locally
