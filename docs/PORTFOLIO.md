@@ -21,9 +21,10 @@ Independent implementation inspired by Sajal Sharma’s portfolio. Schema-checke
 
 25,888 normalized groups; 15,532/5,178/5,178 training/validation/test groups. 36 ambiguous IDs and 188 invalid/nonbinary rows excluded; 68 duplicate texts consolidated. Learned 35 of 36 labels; child_alone has no training or test positives and is explicitly unsupported.
 
-## Resume wording
+## Resume bullets
 
-Built Disaster Message Lab, a reproducible local project demonstrating a duplicate-aware multilabel text-classification lab with reproducible etl, validation-only threshold selection and explicit unsupported-label coverage. Use the numerical results above only with their dataset/evaluation limits; do not imply professional or live deployment outcomes.
+- Built duplicate-aware CSV-to-SQLite ETL and training-only TF-IDF multilabel classification over 25,888 normalized message groups.
+- Evaluated 35 supported labels on 5,178 held-out groups, recording micro F1 0.6691 and macro F1 0.4690, with validation thresholds and unsupported-label disclosure.
 
 ## Limits and attribution
 

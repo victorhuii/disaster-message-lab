@@ -51,3 +51,11 @@ node --check web/app.js
 ```
 
 CI checks numerical/input behavior and real local HTTP routes. Raw data and local artifacts stay under ignored `runtime/`. The figure is generated from recorded evaluation, not a browser screenshot. Browser visual verification, when unavailable, is not claimed.
+
+## Regenerate figures
+
+```sh
+python plot.py
+```
+
+Uses the recorded aggregate evaluation, without fetching data or retraining. Optional CNN example strips require the local training-produced fixture.
