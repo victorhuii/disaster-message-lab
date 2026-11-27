@@ -1,7 +1,7 @@
 # Disaster Message Lab
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Recorded demo](https://disaster-message-lab.pages.dev)
 <!-- project-navigation:end -->
 
 A duplicate-aware multilabel text-classification lab with reproducible ETL, validation-only threshold selection and explicit unsupported-label coverage.
