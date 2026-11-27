@@ -1,0 +1,613 @@
+{
+  "summary": "25,888 normalized message groups; 35/36 labels learned. Duplicate groups never cross splits.",
+  "table": [
+    [
+      "Model",
+      "Micro F1",
+      "Macro F1"
+    ],
+    [
+      "majority",
+      0.361,
+      0.0248
+    ],
+    [
+      "tfidf_logistic",
+      0.6691,
+      0.469
+    ]
+  ],
+  "figure": "/docs/assets/evaluation.png",
+  "results": {
+    "majority": {
+      "micro_F1": 0.36102526813306673,
+      "macro_F1": 0.024805620608899296,
+      "per_label": [
+        {
+          "label": "related",
+          "precision": 0.7670915411355735,
+          "recall": 1.0,
+          "F1": 0.8681967213114754,
+          "positive_support": 3972
+        },
+        {
+          "label": "request",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 925
+        },
+        {
+          "label": "offer",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 20
+        },
+        {
+          "label": "aid_related",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 2224
+        },
+        {
+          "label": "medical_help",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 450
+        },
+        {
+          "label": "medical_products",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 267
+        },
+        {
+          "label": "search_and_rescue",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 147
+        },
+        {
+          "label": "security",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 90
+        },
+        {
+          "label": "military",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 180
+        },
+        {
+          "label": "water",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 337
+        },
+        {
+          "label": "food",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 577
+        },
+        {
+          "label": "shelter",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 445
+        },
+        {
+          "label": "clothing",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 85
+        },
+        {
+          "label": "money",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 107
+        },
+        {
+          "label": "missing_people",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 53
+        },
+        {
+          "label": "refugees",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 177
+        },
+        {
+          "label": "death",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 246
+        },
+        {
+          "label": "other_aid",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 748
+        },
+        {
+          "label": "infrastructure_related",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 383
+        },
+        {
+          "label": "transport",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 235
+        },
+        {
+          "label": "buildings",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 274
+        },
+        {
+          "label": "electricity",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 104
+        },
+        {
+          "label": "tools",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 34
+        },
+        {
+          "label": "hospitals",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 72
+        },
+        {
+          "label": "shops",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 27
+        },
+        {
+          "label": "aid_centers",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 83
+        },
+        {
+          "label": "other_infrastructure",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 243
+        },
+        {
+          "label": "weather_related",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 1441
+        },
+        {
+          "label": "floods",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 405
+        },
+        {
+          "label": "storm",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 495
+        },
+        {
+          "label": "fire",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 63
+        },
+        {
+          "label": "earthquake",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 509
+        },
+        {
+          "label": "cold",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 107
+        },
+        {
+          "label": "other_weather",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 260
+        },
+        {
+          "label": "direct_report",
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0,
+          "positive_support": 1041
+        }
+      ]
+    },
+    "tfidf_logistic": {
+      "micro_F1": 0.6690599057662104,
+      "macro_F1": 0.4689546429680479,
+      "per_label": [
+        {
+          "label": "related",
+          "precision": 0.8522133938706016,
+          "recall": 0.9451158106747231,
+          "F1": 0.8962635788468425,
+          "positive_support": 3972
+        },
+        {
+          "label": "request",
+          "precision": 0.679162072767365,
+          "recall": 0.6659459459459459,
+          "F1": 0.6724890829694323,
+          "positive_support": 925
+        },
+        {
+          "label": "offer",
+          "precision": 0.045454545454545456,
+          "recall": 0.05,
+          "F1": 0.047619047619047616,
+          "positive_support": 20
+        },
+        {
+          "label": "aid_related",
+          "precision": 0.7372690401081569,
+          "recall": 0.7356115107913669,
+          "F1": 0.7364393427864055,
+          "positive_support": 2224
+        },
+        {
+          "label": "medical_help",
+          "precision": 0.4977578475336323,
+          "recall": 0.49333333333333335,
+          "F1": 0.4955357142857143,
+          "positive_support": 450
+        },
+        {
+          "label": "medical_products",
+          "precision": 0.47580645161290325,
+          "recall": 0.4419475655430712,
+          "F1": 0.458252427184466,
+          "positive_support": 267
+        },
+        {
+          "label": "search_and_rescue",
+          "precision": 0.2777777777777778,
+          "recall": 0.3401360544217687,
+          "F1": 0.3058103975535168,
+          "positive_support": 147
+        },
+        {
+          "label": "security",
+          "precision": 0.109375,
+          "recall": 0.23333333333333334,
+          "F1": 0.14893617021276595,
+          "positive_support": 90
+        },
+        {
+          "label": "military",
+          "precision": 0.5202312138728323,
+          "recall": 0.5,
+          "F1": 0.509915014164306,
+          "positive_support": 180
+        },
+        {
+          "label": "water",
+          "precision": 0.634703196347032,
+          "recall": 0.8249258160237388,
+          "F1": 0.7174193548387097,
+          "positive_support": 337
+        },
+        {
+          "label": "food",
+          "precision": 0.7697594501718213,
+          "recall": 0.7764298093587522,
+          "F1": 0.7730802415875755,
+          "positive_support": 577
+        },
+        {
+          "label": "shelter",
+          "precision": 0.6182902584493042,
+          "recall": 0.698876404494382,
+          "F1": 0.6561181434599156,
+          "positive_support": 445
+        },
+        {
+          "label": "clothing",
+          "precision": 0.6153846153846154,
+          "recall": 0.5647058823529412,
+          "F1": 0.588957055214724,
+          "positive_support": 85
+        },
+        {
+          "label": "money",
+          "precision": 0.3503184713375796,
+          "recall": 0.514018691588785,
+          "F1": 0.4166666666666667,
+          "positive_support": 107
+        },
+        {
+          "label": "missing_people",
+          "precision": 0.23404255319148937,
+          "recall": 0.20754716981132076,
+          "F1": 0.22,
+          "positive_support": 53
+        },
+        {
+          "label": "refugees",
+          "precision": 0.38114754098360654,
+          "recall": 0.5254237288135594,
+          "F1": 0.4418052256532066,
+          "positive_support": 177
+        },
+        {
+          "label": "death",
+          "precision": 0.6308411214953271,
+          "recall": 0.5487804878048781,
+          "F1": 0.5869565217391305,
+          "positive_support": 246
+        },
+        {
+          "label": "other_aid",
+          "precision": 0.43253467843631777,
+          "recall": 0.4585561497326203,
+          "F1": 0.445165476963011,
+          "positive_support": 748
+        },
+        {
+          "label": "infrastructure_related",
+          "precision": 0.24081632653061225,
+          "recall": 0.4621409921671018,
+          "F1": 0.31663685152057247,
+          "positive_support": 383
+        },
+        {
+          "label": "transport",
+          "precision": 0.43790849673202614,
+          "recall": 0.2851063829787234,
+          "F1": 0.34536082474226804,
+          "positive_support": 235
+        },
+        {
+          "label": "buildings",
+          "precision": 0.4709141274238227,
+          "recall": 0.6204379562043796,
+          "F1": 0.5354330708661418,
+          "positive_support": 274
+        },
+        {
+          "label": "electricity",
+          "precision": 0.3660130718954248,
+          "recall": 0.5384615384615384,
+          "F1": 0.4357976653696498,
+          "positive_support": 104
+        },
+        {
+          "label": "tools",
+          "precision": 0.125,
+          "recall": 0.029411764705882353,
+          "F1": 0.047619047619047616,
+          "positive_support": 34
+        },
+        {
+          "label": "hospitals",
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "F1": 0.3333333333333333,
+          "positive_support": 72
+        },
+        {
+          "label": "shops",
+          "precision": 0.04419889502762431,
+          "recall": 0.2962962962962963,
+          "F1": 0.07692307692307693,
+          "positive_support": 27
+        },
+        {
+          "label": "aid_centers",
+          "precision": 0.3023255813953488,
+          "recall": 0.1566265060240964,
+          "F1": 0.20634920634920634,
+          "positive_support": 83
+        },
+        {
+          "label": "other_infrastructure",
+          "precision": 0.18411552346570398,
+          "recall": 0.41975308641975306,
+          "F1": 0.2559598494353827,
+          "positive_support": 243
+        },
+        {
+          "label": "weather_related",
+          "precision": 0.7755376344086021,
+          "recall": 0.8008327550312283,
+          "F1": 0.7879822465005121,
+          "positive_support": 1441
+        },
+        {
+          "label": "floods",
+          "precision": 0.6454081632653061,
+          "recall": 0.6246913580246913,
+          "F1": 0.6348808030112923,
+          "positive_support": 405
+        },
+        {
+          "label": "storm",
+          "precision": 0.635483870967742,
+          "recall": 0.795959595959596,
+          "F1": 0.7067264573991031,
+          "positive_support": 495
+        },
+        {
+          "label": "fire",
+          "precision": 0.45161290322580644,
+          "recall": 0.2222222222222222,
+          "F1": 0.2978723404255319,
+          "positive_support": 63
+        },
+        {
+          "label": "earthquake",
+          "precision": 0.8755458515283843,
+          "recall": 0.787819253438114,
+          "F1": 0.8293691830403309,
+          "positive_support": 509
+        },
+        {
+          "label": "cold",
+          "precision": 0.5824175824175825,
+          "recall": 0.4953271028037383,
+          "F1": 0.5353535353535354,
+          "positive_support": 107
+        },
+        {
+          "label": "other_weather",
+          "precision": 0.29859154929577464,
+          "recall": 0.4076923076923077,
+          "F1": 0.34471544715447155,
+          "positive_support": 260
+        },
+        {
+          "label": "direct_report",
+          "precision": 0.5477855477855478,
+          "recall": 0.6772334293948127,
+          "F1": 0.6056701030927835,
+          "positive_support": 1041
+        }
+      ]
+    }
+  },
+  "thresholds": {
+    "related": 0.3,
+    "request": 0.6,
+    "offer": 0.7,
+    "aid_related": 0.5,
+    "medical_help": 0.6,
+    "medical_products": 0.7,
+    "search_and_rescue": 0.6,
+    "security": 0.5,
+    "military": 0.7,
+    "water": 0.6,
+    "food": 0.6,
+    "shelter": 0.6,
+    "clothing": 0.7,
+    "money": 0.6,
+    "missing_people": 0.7,
+    "refugees": 0.6,
+    "death": 0.7,
+    "other_aid": 0.6,
+    "infrastructure_related": 0.5,
+    "transport": 0.7,
+    "buildings": 0.6,
+    "electricity": 0.5,
+    "tools": 0.7,
+    "hospitals": 0.6,
+    "shops": 0.2,
+    "aid_centers": 0.7,
+    "other_infrastructure": 0.5,
+    "weather_related": 0.5,
+    "floods": 0.6,
+    "storm": 0.5,
+    "fire": 0.6,
+    "earthquake": 0.6,
+    "cold": 0.7,
+    "other_weather": 0.6,
+    "direct_report": 0.5
+  },
+  "unsupported": [
+    {
+      "label": "child_alone",
+      "training_positive": 0,
+      "test_positive": 0,
+      "reason": "fewer than 20 training positives or negatives"
+    }
+  ],
+  "coverage": {
+    "learned": 35,
+    "total": 36
+  },
+  "etl": {
+    "raw_messages": 26248,
+    "raw_categories": 26248,
+    "ambiguous_ids_excluded": 36,
+    "invalid_rows_excluded": 188,
+    "valid_joined_rows": 25956,
+    "normalized_groups": 25888,
+    "duplicates_grouped": 68,
+    "training": 15532,
+    "validation": 5178,
+    "test": 5178,
+    "group_overlap": 0
+  },
+  "source": {
+    "files": {
+      "disaster_messages.csv": {
+        "url": "https://raw.githubusercontent.com/sajal2692/disaster-message-classifier/master/data/disaster_messages.csv",
+        "sha256": "8b7ea9553b7d672fba286c04d7824e6360e8c4717dace7e9b60bc888475b9dd3"
+      },
+      "disaster_categories.csv": {
+        "url": "https://raw.githubusercontent.com/sajal2692/disaster-message-classifier/master/data/disaster_categories.csv",
+        "sha256": "6f0676c65bb40756ca48b4a807803e4fb3bcef6360324efae00c90d21d6251e9"
+      }
+    },
+    "cached_utc": "2026-11-27T22:08:49.248945+00:00"
+  },
+  "environment": {
+    "python": "3.14.2",
+    "sklearn": "1.9.1",
+    "numpy": "2.4.2"
+  },
+  "features": 10000,
+  "limits": [
+    "Scores apply to supported labels; unsupported labels and support counts are disclosed, not silently removed from the dataset.",
+    "Ambiguous IDs/nonbinary labels are excluded; duplicate normalized text unions annotations, which may preserve labeling noise.",
+    "Random group holdout does not establish generalization to future disasters or new languages.",
+    "Translated historical messages and incomplete dataset licensing metadata; raw records/SQLite/model artifacts stay local.",
+    "Classifier outputs are not calibrated confidence or emergency decisions."
+  ]
+}
