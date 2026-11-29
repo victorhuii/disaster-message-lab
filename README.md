@@ -1,10 +1,14 @@
 # Disaster Message Lab
 
 <!-- project-navigation:start -->
-[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Recorded demo](https://disaster-message-lab.pages.dev)
+[Architecture](docs/ARCHITECTURE.md) · [Design choices](docs/DECISIONS.md) · [Portfolio](docs/PORTFOLIO.md) · [Demo and deployment](docs/DEPLOYMENT.md) · [Open app](https://disaster-message-lab.pages.dev)
 <!-- project-navigation:end -->
 
 A duplicate-aware multilabel text-classification lab with reproducible ETL, validation-only threshold selection and explicit unsupported-label coverage.
+
+## Use online
+
+[Open the working message classifier](https://disaster-message-lab.pages.dev). Type a new English message and run the frozen TF-IDF/logistic model on your device. There is no message upload, Python installation, backend or paid API. Outputs remain research labels, not emergency-routing decisions.
 
 ## Run locally
 
@@ -63,3 +67,7 @@ python plot.py
 ```
 
 Uses the recorded aggregate evaluation, without fetching data or retraining. Optional CNN example strips require the local training-produced fixture.
+
+## Browser model and original data credit
+
+The browser serves derived numeric coefficients, vocabulary/IDF and thresholds, not raw messages or a Python pickle. The original collection is documented by [its author](https://github.com/rmunro/disaster_response_messages), whose repository publishes an attribution license. The frozen study still uses the earlier cited Udacity-formatted copy; no data or model was replaced for hosting. See [attribution](ATTRIBUTION.md) and [browser architecture](docs/ARCHITECTURE.md).

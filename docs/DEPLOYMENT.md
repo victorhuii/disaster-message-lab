@@ -1,56 +1,32 @@
 # Deployment
 
-## Current public demo
+[Open the working classifier](https://disaster-message-lab.pages.dev). The page evaluates new messages with the same frozen model in a local browser worker. It is no longer a recorded-only report.
 
-**Mode:** Recorded multilabel evaluation.
+## Cloudflare Pages
 
-Published to Cloudflare Pages. HTML, required assets, security headers and missing-API 404 behavior were verified.
+- Root: repository root.
+- Build: `python3 scripts/build_demo.py`.
+- Output: `site`.
+- Backend, database, API keys, Python runtime and training: none.
 
-[Open recorded demo](https://disaster-message-lab.pages.dev)
-
-The Pages package is a **recorded-results demo**, not the full interactive application. It displays existing evidence and engineering choices. It has no API, uploads, new inference, live scans, trading or saved user state. The original local application remains available through the README.
-
-## Cloudflare Pages settings
-
-| Setting | Value |
-| --- | --- |
-| Repository | `victorhuii/disaster-message-lab` |
-| Production branch | `main` |
-| Framework | None / custom |
-| Root directory | Repository root |
-| Build command | `python3 scripts/build_demo.py` |
-| Output directory | `site` |
-
-Connect this repository in Workers & Pages, select Pages and import the Git repository. The committed `wrangler.jsonc` records the output directory; no credentials or account IDs are committed. Cloudflare supplies the deployed URL after a successful build. Do not add a guessed `pages.dev` URL to the profile.
-
-For a direct upload after local checks:
+The public numeric model is approximately 2.8 MB of coefficients plus vocabulary/IDF metadata. Messages are processed on the device and are not uploaded. Raw message CSVs, SQLite and `runtime/model.pkl` are not served. Dataset origin and the bundled stopword-license notice are linked in [attribution](../ATTRIBUTION.md).
 
 ```sh
+npm ci --ignore-scripts
+npm test
 python3 scripts/build_demo.py
 python3 scripts/check_demo.py
-npx wrangler pages project create --force disaster-message-lab --production-branch main
-npx wrangler pages deploy --force site --project-name disaster-message-lab
+npx wrangler pages deploy --force site --project-name disaster-message-lab --branch main
 ```
 
-The `--force` option here selects the existing Pages command path when recent Wrangler versions default to Workers migration; it does not bypass application checks or overwrite a project. Run the project-create command only for a new Pages project. Use the actual returned deployment URL. Git-connected Pages builds automatically from subsequent pushes; direct uploads must be repeated after changes. The `demo package` workflow validates and uploads a download-only artifact; it does not deploy or store a Cloudflare token.
+Direct uploads must be published again after changes. CI tests and packages the app without Cloudflare secrets. `--force` selects Pages rather than Wrangler’s automatic Workers migration.
 
-## Full application hosting
+## Refreshing the model
 
-**Backend:** Python/scikit-learn inference service for new messages.
+Use `scripts/export_browser.py --checkpoint PATH` only with the trusted existing local artifact. This development-only step exports numeric parameters and independent Python reference messages. It does not retrain, retune thresholds or rerun the held-out evaluation. Commit model metadata, coefficients and reference fixtures together. Normal builds never deserialize a pickle.
 
-**Storage/jobs:** Private trusted model/vocabulary artifacts; SQLite only for ETL, not required for serving.
+## Checks and limits
 
-**Remaining public-service work:** Raw-data/model redistribution rights are unresolved. Clear hosted-use rights, provision trusted artifacts, load models once, bound text/concurrency, and use a production adapter. Never deploy as emergency dispatch.
+All 35 scores/threshold decisions match Python within 0.000000000001 on 20 hand-written and Unicode-edge inputs. Tests exercise actual worker initialization/prediction/errors and the actual form on changed text. Blank, nonstring, extra-field and over-3,000-character inputs are rejected. Unsupported labels remain explicit, and unmatched vocabulary is reported as intercept-only output.
 
-Static Pages does not execute the existing Python HTTP server or native C++ binaries. Reusing the local server with a public bind address is not sufficient production hardening. Use a supervised/containerized service for those runtimes, keep any secrets server-side, and enforce application-specific input/work limits. A Workers port would be a separate implementation and validation effort, not an automatic setting.
-
-## Release checks
-
-- Build/check the exact output directory; deploy only that directory.
-- Preserve ownership, source credits and historical/synthetic labels.
-- Verify returned HTTPS URL, expected assets, security headers and actual user paths after publishing.
-- For API-backed demos, test health, a real data request, exact-origin CORS and visible network errors.
-- Keep model artifacts, databases, raw datasets, credentials and private uploads outside the public static bundle.
-- Browser visual/audio/device QA was unavailable in this session. Automated checks do not establish that testing.
-
-References: [Cloudflare static HTML](https://developers.cloudflare.com/pages/framework-guides/deploy-anything/), [build settings](https://developers.cloudflare.com/pages/configuration/build-configuration/), [headers](https://developers.cloudflare.com/pages/configuration/headers/), [asset limits](https://developers.cloudflare.com/pages/platform/limits/).
+This is an English-language research classifier, not emergency routing. Soft scores are uncalibrated and historical F1 does not establish future-event performance. Actual browser/device visual QA is separate from DOM/worker/numerical testing.

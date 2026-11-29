@@ -15,3 +15,7 @@ Disaster Message Lab — implementation rationale and tradeoffs.
 Ownership: **Independent educational study**. Attribution and source notices remain in the [README](../README.md).
 
 See [architecture](ARCHITECTURE.md) and [portfolio notes](PORTFOLIO.md) for implementation details and existing evidence. This documentation update does not add a new benchmark or training run.
+
+## Browser execution
+
+A sparse TF-IDF vector and 35 linear models are small enough for client inference. Numeric export removes a serving backend and keeps message text on the visitor’s device. Float64 coefficients and matched text preprocessing preserve the original decisions. Unknown-vocabulary inputs are explicitly identified as intercept-only output; scores remain uncalibrated.
